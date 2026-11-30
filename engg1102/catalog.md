@@ -43,6 +43,15 @@ Introductory editor practice. Course-specific learning objectives and assessment
     "labelClass": "purple ribbon"
   },
   {
+    "name": "Water Level Alarm",
+    "description": "Calibrate a water sensor, show the water level as a bar graph, and beep with an umbrella icon when the sensor gets wet.",
+    "url": "/unb-tutorials/engg1102/lessons/water-level-alarm",
+    "cardType": "tutorial",
+    "imageUrl": "/unb-tutorials/engg1102/static/water-level-alarm.svg",
+    "label": "Sensor",
+    "labelClass": "teal ribbon"
+  },
+  {
     "name": "Debug Challenge 1: Toggle Counter",
     "description": "Find and fix the fault: button A should toggle the LED only four times until button B resets the count.",
     "url": "/unb-tutorials/engg1102/lessons/debug-challenge-1",

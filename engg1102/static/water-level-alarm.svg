@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Water Level Alarm</title><desc id="desc">A glass of water with a water sensor dipped in it and a rising bar graph beside the words Read, Beep, Alert.</desc>
+<rect width="640" height="360" rx="20" fill="#eaf1f7"/>
+<path d="M70 90 L90 300 L230 300 L250 90 Z" fill="none" stroke="#16344b" stroke-width="8" stroke-linejoin="round"/>
+<path d="M82 180 L92 292 L228 292 L238 180 Z" fill="#3b82f6" opacity="0.55"/>
+<rect x="140" y="60" width="40" height="170" rx="4" fill="#16344b"/>
+<path d="M150 100 V215 M160 100 V215 M170 100 V215" stroke="#eaf1f7" stroke-width="3"/>
+<path d="M270 120 Q262 135 270 145 Q278 135 270 120 Z" fill="#3b82f6"/>
+<rect x="285" y="250" width="14" height="40" fill="#3b82f6"/><rect x="305" y="220" width="14" height="70" fill="#3b82f6"/><rect x="325" y="190" width="14" height="100" fill="#3b82f6"/>
+<text x="375" y="125" font-family="sans-serif" font-size="32" fill="#16344b">Sensor</text><text x="375" y="175" font-family="sans-serif" font-size="26" fill="#16344b">Read</text><text x="375" y="215" font-family="sans-serif" font-size="26" fill="#16344b">Beep</text><text x="375" y="255" font-family="sans-serif" font-size="26" fill="#16344b">Alert</text>
+</svg>
