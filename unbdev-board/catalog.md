@@ -25,13 +25,11 @@ Instructor previews of activities using the integrated board. Physical validatio
     "labelClass": "orange ribbon"
   },
   {
-    "name": "Control the motors (instructor preview)",
-    "description": "Explore left/right motor channels, signed speed, timed commands, braking and driver disable. No physical motor testing is authorized by this preview.",
+    "name": "Control the motors",
+    "description": "Control left and right motor channels with signed speed, explicit direction, timed runs, in-place turns, braking, and driver enable/disable.",
     "url": "/unb-tutorials/unbdev-board/lessons/motor-control",
     "cardType": "tutorial",
-    "imageUrl": "/unb-tutorials/unbdev-board/static/motors.svg",
-    "label": "Hardware unverified",
-    "labelClass": "orange ribbon"
+    "imageUrl": "/unb-tutorials/unbdev-board/static/motors.svg"
   },
   {
     "name": "Wi-Fi and MQTT (instructor preview)",

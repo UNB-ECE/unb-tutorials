@@ -12,7 +12,14 @@ The simulator does not supply the integrated board microphone signal. Compiling 
 
 ## Read a level
 
-In ``||basic:on start||``, set a variable named **level** to ``||UNBDev:UNBdev.board sound level||``. Add the microphone block with ``||UNBDev:UNBdev.board microphone enabled||``, then show **level** with ``||basic:show number level||`` on the micro:bit display. The first sound-level read initializes the microphone; explicit enable also restores the remembered threshold and refreshes its baseline. The number is a relative controller RMS reading, **not decibels**. No exact number is guaranteed.
+Your workspace starts with ``||basic:on start||`` and ``||basic:forever||``. Leave ``||basic:forever||`` empty until the next step.
+
+In ``||basic:on start||``:
+1. Open ``||variables:Variables||``, make a variable named **level**, and drag ``||variables:set level to 0||`` into ``||basic:on start||``. Drop ``||UNBDev:UNBdev.board sound level||`` (from ``||UNBDev:UNBdev.board||`` → **Microphone**) into its slot.
+2. Under it, add ``||UNBDev:UNBdev.board microphone enabled||``.
+3. From ``||basic:Basic||``, add ``||basic:show number level||`` to display **level** on the micro:bit screen.
+
+The first sound-level read initializes the microphone; explicit enable also restores the remembered threshold and refreshes its baseline. The number is a relative controller RMS reading, **not decibels**. No exact number is guaranteed.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -22,7 +29,7 @@ basic.showNumber(level)
 
 ## Watch changing sound
 
-Add a ``||basic:forever||`` loop to read **level**, then ``||basic:show number level||`` and ``||basic:pause 500 ms||``. On real hardware, compare quiet surroundings with normal speech. Record what actually happens instead of expecting a fixed value. In the simulator, integrated microphone readings are unavailable; a displayed zero does not prove silence on a real board.
+Keep your ``||basic:on start||`` blocks. Inside ``||basic:forever||`` (from ``||basic:Basic||``, separate from ``||basic:on start||``), add ``||variables:set level to||`` with ``||UNBDev:UNBdev.board sound level||``, then ``||basic:show number level||`` and ``||basic:pause (ms) 500||``. On real hardware, compare quiet surroundings with normal speech. Record what actually happens instead of expecting a fixed value. In the simulator, integrated microphone readings are unavailable; a displayed zero does not prove silence on a real board.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -37,7 +44,7 @@ basic.forever(function () {
 
 ## Refresh the baseline quietly
 
-Add ``||input:on button A pressed||`` and ``||UNBDev:update UNBdev.board microphone baseline||`` inside it. Let the surroundings become quiet, then briefly press and release logical A. This asks the controller to recalculate its ambient reference; the firmware calibration duration and acoustic behavior are not established here. On older boards printed A/B labels may be reversed: confirm logical buttons with your instructor.
+Open ``||input:Input||`` and drag ``||input:on button A pressed||`` onto the workspace, **separate** from ``||basic:on start||`` and ``||basic:forever||``. Inside ``||input:on button A pressed||``, add ``||UNBDev:update UNBdev.board microphone baseline||`` from ``||UNBDev:UNBdev.board||`` → **Microphone**. Let the surroundings become quiet, then briefly press and release logical A. This asks the controller to recalculate its ambient reference; the firmware calibration duration and acoustic behavior are not established here. On older boards printed A/B labels may be reversed: confirm logical buttons with your instructor.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -55,7 +62,7 @@ basic.forever(function () {
 
 ## Choose a threshold
 
-In ``||basic:on start||``, after enable, add ``||UNBDev:set UNBdev.board sound threshold to 50||``. This is a starting value to adjust with your instructor, not a universal loudness boundary. Valid values are **1–65535**; the API rounds and constrains them. Keep your quiet/louder observations for comparison. Changing the threshold is different from reading a sound level.
+In ``||basic:on start||``, right after ``||UNBDev:UNBdev.board microphone enabled||`` (and before ``||basic:show number level||``), add ``||UNBDev:set UNBdev.board sound threshold to 50||``. Keep ``||input:on button A pressed||`` and ``||basic:forever||`` unchanged. This is a starting value to adjust with your instructor, not a universal loudness boundary. Valid values are **1–65535**; the API rounds and constrains them. Keep your quiet/louder observations for comparison. Changing the threshold is different from reading a sound level.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -74,7 +81,12 @@ basic.forever(function () {
 
 ## Ask whether the threshold was reached
 
-Save a copy of your level-reading program first. Replace the entire ``||basic:forever||`` loop with the loop below. The ``||UNBDev:has UNBdev.board sound threshold been reached?||`` block reads the controller threshold flag: a reply of 1 is true. A tick is expected when the flag is set; a cross means it was not set when read. Firmware/hardware observations remain unverified. Do not add the loud-sound event yet: it uses and clears the same flag.
+Save a copy of your level-reading program first. Keep ``||basic:on start||`` and ``||input:on button A pressed||``, and replace the blocks inside ``||basic:forever||`` with:
+1. An ``||logic:if ... then ... else||`` block from ``||logic:Logic||`` using ``||UNBDev:has UNBdev.board sound threshold been reached?||`` as the condition.
+2. Inside the **if** branch, ``||basic:show icon||`` (tick / Yes); inside the **else** branch, ``||basic:show icon||`` (cross / No).
+3. Below the **if / else** block (still inside ``||basic:forever||``), ``||basic:pause (ms) 500||``.
+
+The ``||UNBDev:has UNBdev.board sound threshold been reached?||`` block reads the controller threshold flag: a reply of 1 is true. A tick is expected when the flag is set; a cross means it was not set when read. Firmware/hardware observations remain unverified. Do not add the loud-sound event yet: it uses and clears the same flag.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -96,7 +108,7 @@ basic.forever(function () {
 
 ## Acknowledge the flag
 
-Inside the true branch, after showing the tick, pause ``||basic:pause 500 ms||``, then ``||UNBDev:clear UNBdev.board sound threshold flag||``. In quiet conditions the next read is expected to be false; continuing sound can immediately set it again. A repeated tick alone does not prove clear failed. Keep the brief display so you can see the indication. Save this polling version separately before the next step.
+Inside ``||basic:forever||``, in the **if** (true) branch right below showing the tick, add ``||basic:pause (ms) 500||``, then ``||UNBDev:clear UNBdev.board sound threshold flag||``. In quiet conditions the next read is expected to be false; continuing sound can immediately set it again. A repeated tick alone does not prove clear failed. Keep the brief display so you can see the indication. Save this polling version separately before the next step.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -120,7 +132,7 @@ basic.forever(function () {
 
 ## Use an event instead of polling
 
-Delete the entire ``||basic:forever||`` loop before adding this event. Keep ``||basic:on start||`` and ``||input:on button A pressed||``. Add ``||UNBDev:on UNBdev.board loud sound||`` with ``||basic:show icon||``, a ``||basic:pause 200 ms||`` and ``||basic:clear screen||``. The event wrapper clears the threshold flag when registered and again after the handler finishes; no competing polling/reset loop is needed. One clap is not guaranteed to produce exactly one event. On the simulator, integrated microphone events are not supplied.
+Delete the entire ``||basic:forever||`` loop before adding this event. Keep ``||basic:on start||`` and ``||input:on button A pressed||``. From ``||UNBDev:UNBdev.board||`` → **Microphone**, drag ``||UNBDev:on UNBdev.board loud sound||`` onto the workspace as a **separate** block. Inside ``||UNBDev:on UNBdev.board loud sound||``, add ``||basic:show icon||`` (tick), ``||basic:pause (ms) 200||``, and ``||basic:clear screen||`` from ``||basic:Basic||``. The event wrapper clears the threshold flag when registered and again after the handler finishes; no competing polling/reset loop is needed. One clap is not guaranteed to produce exactly one event. On the simulator, integrated microphone events are not supplied.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
@@ -139,7 +151,7 @@ UNBdevBoardMic.onLoudSound(function () {
 
 ## Finish with the microphone disabled
 
-Add ``||input:on button B pressed||``, set the microphone to ``||UNBDev:UNBdev.board microphone disabled||``, then show **STOP** with ``||basic:show string STOP||``. Briefly press and release logical B on the board to request disable. This program already performed its first sound-level read during startup. Do not add further sound-level reads or new event registration after stopping: a first lazy initialization can otherwise enable the microphone. Reset/restart the program to try again. Disable behavior must be confirmed externally; the simulator only checks supported program flow.
+Open ``||input:Input||`` and drag ``||input:on button B pressed||`` (change the dropdown from **A** to **B**) onto the workspace, **separate** from your other blocks. Inside ``||input:on button B pressed||``, add ``||UNBDev:UNBdev.board microphone disabled||``, then ``||basic:show string STOP||`` from ``||basic:Basic||``. Briefly press and release logical B on the board to request disable. This program already performed its first sound-level read during startup. Do not add further sound-level reads or new event registration after stopping: a first lazy initialization can otherwise enable the microphone. Reset/restart the program to try again. Disable behavior must be confirmed externally; the simulator only checks supported program flow.
 
 ```blocks
 let level = UNBdevBoardMic.soundLevel()
