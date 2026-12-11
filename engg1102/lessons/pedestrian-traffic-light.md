@@ -148,5 +148,7 @@ music.playTone(Note.C, music.beat(BeatFraction.Quarter))
 🎉 Well done! You built a device with an **input** (button A), **outputs** (BLiXels and the screen), a **sequence** with **timing**, and a **loop**. It always returns to a known **normal state**, which is how real control systems stay safe.
 
 ```package
-unbdev-board=github:UNB-ECE/pxt-unbdev-board#v0.4.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.4.1
+unbdev-rfid=github:unb-ece/pxt-unbdev-rfid#v0.1.0
+unbdev-thermo=github:unb-ece/pxt-unbdev-thermo#v0.1.1
 ```

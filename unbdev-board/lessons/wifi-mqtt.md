@@ -207,5 +207,5 @@ Finish with the disconnect procedure, then remove real credentials before sharin
 The simulator does not reproduce the integrated ESP32, network or broker. Compiler success checks API usage only. This preview claims no deployed-editor completion or physical validation. The instructor coverage matrix and evidence form are in `wifi-mqtt-validation.md` in the UNBDev Board Guide collection. Click **Done** to retain your project privately.
 
 ```package
-unbdev-board=github:UNB-ECE/pxt-unbdev-board#v0.4.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.4.1
 ```
