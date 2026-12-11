@@ -29,5 +29,8 @@ jobs:
       - name: Validate the collections
         run: node scripts/validate.mjs
 
+      - name: Check the collection index
+        run: node scripts/build-index.mjs --check
+
       - name: Validate the validator
         run: node scripts/selftest.mjs

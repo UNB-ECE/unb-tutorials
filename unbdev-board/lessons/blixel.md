@@ -224,5 +224,5 @@ With the lights off, go back to ``||basic:on start||`` and change ``||UNBDev:set
 Keep the completed project at 20% brightness. Explain why shift can lose a colour but rotate wraps it, why 50/100 lights three of five pixels, and how RGB, HSL, and named colours feed the same setting block. Compilation and the simulator panel check the program flow and the requested light pattern; only your recorded board test verifies the physical BLiXels. Click **Done** to keep your project.
 
 ```package
-unbdev-board=github:UNB-ECE/pxt-unbdev-board#v0.4.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.4.1
 ```

@@ -140,5 +140,7 @@ music.playMelody("C D E F G A B C5 ", 120)
 🎉 Well done! You built a device with an **input** (button A) and three **outputs**: sound, lights, and the screen. It gives **instant feedback**, uses a **loop** to flash, and always returns to a known **normal state**.
 
 ```package
-unbdev-board=github:UNB-ECE/pxt-unbdev-board#v0.4.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.4.1
+unbdev-rfid=github:unb-ece/pxt-unbdev-rfid#v0.1.0
+unbdev-thermo=github:unb-ece/pxt-unbdev-thermo#v0.1.1
 ```

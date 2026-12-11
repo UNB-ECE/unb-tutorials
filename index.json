@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "engg1102",
+      "title": "ENGG 1102",
+      "catalog": "/unb-tutorials/engg1102/catalog",
+      "kind": "course",
+      "courseCategory": "ENGG1102",
+      "contentHash": "bf4c72a60dc3db39285c56b49162d4eca3c712c586e393088db4c0e95a6cbf2d",
+      "extensions": [
+        {
+          "package": "unbdev-board",
+          "repo": "unb-ece/pxt-unbdev-board",
+          "ref": "v0.4.1"
+        },
+        {
+          "package": "unbdev-rfid",
+          "repo": "unb-ece/pxt-unbdev-rfid",
+          "ref": "v0.1.0"
+        },
+        {
+          "package": "unbdev-thermo",
+          "repo": "unb-ece/pxt-unbdev-thermo",
+          "ref": "v0.1.1"
+        },
+        {
+          "package": "unbdev-water",
+          "repo": "unb-ece/pxt-unbdev-water",
+          "ref": "v0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "unbdev-board",
+      "title": "UNBDev Board Guide",
+      "catalog": "/unb-tutorials/unbdev-board/catalog",
+      "kind": "guide",
+      "contentHash": "666820e4c92fa2a37ac9a233338184a217f4e2d50c61d601516e01dc39040431",
+      "extensions": [
+        {
+          "package": "unbdev-board",
+          "repo": "unb-ece/pxt-unbdev-board",
+          "ref": "v0.4.1"
+        }
+      ]
+    }
+  ],
+  "contentHash": "a79839677ba3e8d032c2483b8b84b5e99f69865ac7c2efa3f340cb4de0e6cb33"
+}

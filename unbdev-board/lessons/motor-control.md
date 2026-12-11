@@ -253,5 +253,5 @@ Test all four inputs in the simulator (and when ready, download to your UNBdev.b
 Click **Done** to keep your project.
 
 ```package
-unbdev-board=github:UNB-ECE/pxt-unbdev-board#v0.4.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.4.1
 ```
