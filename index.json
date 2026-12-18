@@ -7,7 +7,7 @@
       "catalog": "/unb-tutorials/engg1102/catalog",
       "kind": "course",
       "courseCategory": "ENGG1102",
-      "contentHash": "2f8e32a348fc5982e9666c1e5b6a96e2d320e5ba14eacfaff5078710500ca65b",
+      "contentHash": "12653c59d7865040681706ae48696ff453548b80eeb93ca37f6d5ed7130c66be",
       "extensions": [
         {
           "package": "unbdev-board",
@@ -46,5 +46,5 @@
       ]
     }
   ],
-  "contentHash": "71ebd93730886b238cb05cc1582662d624226e307afd8d5905f03916d06dccbf"
+  "contentHash": "c1c12e562fb40cc7fe1f03c9c0a18b35be96d5dfc0eff138371acde63b562f84"
 }
