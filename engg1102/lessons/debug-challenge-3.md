@@ -105,7 +105,7 @@ basic.forever(function () {
 ```
 
 ```package
-unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.2
 unbdev-rfid=github:unb-ece/pxt-unbdev-rfid#v0.1.0
 unbdev-thermo=github:unb-ece/pxt-unbdev-thermo#v0.1.1
 ```

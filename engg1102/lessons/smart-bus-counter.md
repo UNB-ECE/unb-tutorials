@@ -657,7 +657,7 @@ led.plotBarGraph(0, 5)
 🎉 Well done! You built a device that uses a **sensor** to measure the world, **variables** to remember its **state**, and **decisions** to control a **servo** and an **LED**. Counting each passenger only once, by watching for when they **arrive**, is called **edge detection**. You used it again to time the button. Engineers use it everywhere, from turnstiles to factory conveyor belts.
 
 ```package
-unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.2
 unbdev-rfid=github:unb-ece/pxt-unbdev-rfid#v0.1.0
 unbdev-thermo=github:unb-ece/pxt-unbdev-thermo#v0.1.1
 ```
