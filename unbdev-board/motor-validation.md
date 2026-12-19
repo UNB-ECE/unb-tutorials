@@ -1,7 +1,7 @@
 # Motor tutorial API coverage and hardware notes
 
 Lesson: [Control UNBdev.board motors](lessons/motor-control.md). The lesson uses
-extension revision `v0.5.0`, which includes the motor API and simulator panel
+extension revision `v0.5.2`, which includes the motor API and simulator panel
 reporting for driver state, direction, speed, and braking.
 
 ## API coverage

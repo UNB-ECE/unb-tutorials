@@ -6,7 +6,7 @@
  * nearest cm, is at most HEIGHT_LIMIT_CM (6 cm, so up to about 6.4 cm).
  *
  * Extensions:
- *   - unbdev-board  github:UNB-ECE/pxt-unbdev-board#22ed7d76838be66d456de13efc1604b1037dbefe
+ *   - unbdev-board  github:UNB-ECE/pxt-unbdev-board#v0.5.2
  *   - i2cLCD1602    github:makecode-extensions/i2cLCD1602
  *
  * Wiring:

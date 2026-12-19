@@ -6,7 +6,7 @@ Reusable instructor-preview activities for the integrated UNBdev.board.
 
 [Send messages with Wi-Fi and MQTT](lessons/wifi-mqtt.md) covers all nine public
 Wi-Fi/MQTT blocks and both text/number receive modes at the collection's pinned
-extension revision `v0.5.0` (v0.3.1).
+extension revision `v0.5.2` (v0.3.1).
 It requires an instructor-approved lab network and anonymous unencrypted MQTT
 broker on TCP 1883. Real credentials must never be committed or shared.
 The [coverage and validation record](wifi-mqtt-validation.md) includes setup,
@@ -18,7 +18,7 @@ the card remains **Hardware unverified**.
 - Publication reviewer: the UNB-ECE repository maintainer. Physical/student-readiness review remains required under [#140](https://github.com/UNB-ECE/unb-platform/issues/140).
 - [BLiXel lesson](lessons/blixel.md) and [card image](static/blixel.svg) were copied without content changes from UNB-ECE/pxt-microbit revision `94b7bfe64ae6348f477f42d0a52ab97e8ea77a3b`, paths `docs/projects/unbdev-board/blixel.md` and `docs/static/tutorials/unbdev-blixel.svg`.
 - [Motor control](lessons/motor-control.md) covers the left/right motor channels, signed speed, explicit direction, timed runs, in-place turns, braking, and driver enable/disable using `on start`, button inputs, and `on shake`; see [motor API coverage](motor-validation.md).
-- The lesson retains extension revision `v0.5.0`. Relocated catalog URLs use the editor's reserved `/unb-tutorials` namespace; hosting/editor integration is tracked in [#185](https://github.com/UNB-ECE/unb-platform/issues/185) and [#186](https://github.com/UNB-ECE/unb-platform/issues/186).
+- The lesson retains extension revision `v0.5.2`. Relocated catalog URLs use the editor's reserved `/unb-tutorials` namespace; hosting/editor integration is tracked in [#185](https://github.com/UNB-ECE/unb-platform/issues/185) and [#186](https://github.com/UNB-ECE/unb-platform/issues/186).
 
 ## Hardware warning
 
@@ -31,7 +31,7 @@ Use the UNB IDE Tutorial Tool for Markdown preview; simulator/compiler evidence 
 ## Microphone instructor preview
 
 [Explore the microphone](lessons/microphone.md) covers all seven public microphone
-blocks at extension commit `c870228e696624519cee1c312c65b229270dfa95`.
+blocks at extension revision `v0.5.2`.
 [Coverage and validation](microphone-validation.md) separates software evidence from
 external board observations. The card remains **Hardware unverified**.
 Authoring/publication is governed by [unb-platform #141](https://github.com/UNB-ECE/unb-platform/issues/141);
@@ -40,6 +40,6 @@ no lesson is bundled into pxt-microbit.
 ## Motor control
 
 The [motor control lesson](lessons/motor-control.md) uses extension revision
-`v0.5.0`, which models the motor driver and left/right channels in the
+`v0.5.2`, which models the motor driver and left/right channels in the
 UNBdev.board simulator panel. See [motor API coverage](motor-validation.md) for
 the full API list and external power setup notes.

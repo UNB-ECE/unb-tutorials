@@ -255,7 +255,7 @@ music.playMelody("C D E F G A B C5 ", 120)
 🎉 Well done! You built a device with an **analog input** (the water sensor) and two **outputs**: sound and the screen. You **calibrated** a sensor with your own measurements, used a **threshold** to make a yes/no decision, and used an **event** to beep only once per change.
 
 ```package
-unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.1
+unbdev-board=github:unb-ece/pxt-unbdev-board#v0.5.2
 unbdev-rfid=github:unb-ece/pxt-unbdev-rfid#v0.1.0
 unbdev-thermo=github:unb-ece/pxt-unbdev-thermo#v0.1.1
 unbdev-water=github:unb-ece/pxt-unbdev-water#v0.1.0

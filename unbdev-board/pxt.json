@@ -2,7 +2,7 @@
     "name": "unbdev-board",
     "description": "UNBdev.board tutorial authoring course extension",
     "dependencies": {
-        "unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.5.1",
+        "unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.5.2",
         "microphone": "*"
     },
     "files": [
